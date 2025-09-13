@@ -6,7 +6,7 @@
 #include <stdio.h>
 
 // 屏幕类型定义 - 使用0.96寸屏幕
-#define TFT96    // 0.96寸屏幕 (160x80)
+#define TFT96     // 修复宏定义缺失的问题，添加TFT96宏定义以支持0.96寸LCD屏幕
 
 #define WHITE     0xFFFF
 #define BLACK     0x0000
