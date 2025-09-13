@@ -3,7 +3,7 @@
 #include "spi.h"
 #include "tim.h"
 
-//SPIÏÔÊ¾ÆÁ½Ó¿Ú
+//SPIæ˜¾ç¤ºå±æ¥å£
 //LCD_RST
 #define LCD_RST_SET     
 #define LCD_RST_RESET  
@@ -165,7 +165,7 @@ void LCD_SoftPWMCtrlRun(void)
 {
 	static uint32_t timecount;
 
-	/* 10ms ÖÜÆÚ */
+	/* 10ms å‘¨æœŸ */
 	if (timecount > 1000)
 		timecount = 0;
 	else
@@ -185,9 +185,9 @@ void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim)
 	} 
 }
 
-// ÆÁÄ»Öğ½¥±äÁÁ»òÕß±ä°µ
-// Brightness_Dis: Ä¿±êÖµ
-// time: ´ïµ½Ä¿±êÖµµÄÊ±¼ä,µ¥Î»: ms
+// å±å¹•é€æ¸å˜äº®æˆ–è€…å˜æš—
+// Brightness_Dis: ç›®æ ‡å€¼
+// time: è¾¾åˆ°ç›®æ ‡å€¼çš„æ—¶é—´,å•ä½: ms
 void LCD_Light(uint32_t Brightness_Dis,uint32_t time)
 {
 	uint32_t Brightness_Now;
@@ -228,13 +228,13 @@ void LCD_Light(uint32_t Brightness_Dis,uint32_t time)
 	}
 }
 	
-uint16_t POINT_COLOR=0xFFFF;	//»­±ÊÑÕÉ«
-uint16_t BACK_COLOR=BLACK;  //±³¾°É« 
-//ÔÚÖ¸¶¨Î»ÖÃÏÔÊ¾Ò»¸ö×Ö·û
-//x,y:ÆğÊ¼×ø±ê
-//num:ÒªÏÔÊ¾µÄ×Ö·û:" "--->"~"
-//size:×ÖÌå´óĞ¡ 12/16
-//mode:µş¼Ó·½Ê½(1)»¹ÊÇ·Çµş¼Ó·½Ê½(0)  
+uint16_t POINT_COLOR=0xFFFF;	//ç”»ç¬”é¢œè‰²
+uint16_t BACK_COLOR=BLACK;  //èƒŒæ™¯è‰² 
+//åœ¨æŒ‡å®šä½ç½®æ˜¾ç¤ºä¸€ä¸ªå­—ç¬¦
+//x,y:èµ·å§‹åæ ‡
+//num:è¦æ˜¾ç¤ºçš„å­—ç¬¦:" "--->"~"
+//size:å­—ä½“å¤§å° 12/16
+//mode:å åŠ æ–¹å¼(1)è¿˜æ˜¯éå åŠ æ–¹å¼(0)  
 
 void LCD_ShowChar(uint16_t x,uint16_t y,uint8_t num,uint8_t size,uint8_t mode)
 {  							  
@@ -250,16 +250,16 @@ void LCD_ShowChar(uint16_t x,uint16_t y,uint8_t num,uint8_t size,uint8_t mode)
   ST7735_GetXSize(&st7735_pObj,&w);
 	ST7735_GetYSize(&st7735_pObj,&h);
 	
-	//ÉèÖÃ´°¿Ú		   
-	num=num-' ';//µÃµ½Æ«ÒÆºóµÄÖµ
+	//è®¾ç½®çª—å£		   
+	num=num-' ';//å¾—åˆ°åç§»åçš„å€¼
 	count = 0;
 	
-	if(!mode) //·Çµş¼Ó·½Ê½
+	if(!mode) //éå åŠ æ–¹å¼
 	{
 		for(t=0;t<size;t++)
 		{   
-			if(size==12)temp=asc2_1206[num][t];  //µ÷ÓÃ1206×ÖÌå
-			else temp=asc2_1608[num][t];		 //µ÷ÓÃ1608×ÖÌå
+			if(size==12)temp=asc2_1206[num][t];  //è°ƒç”¨1206å­—ä½“
+			else temp=asc2_1608[num][t];		 //è°ƒç”¨1608å­—ä½“
 			
 			for(t1=0;t1<8;t1++)
 			{			    
@@ -274,23 +274,23 @@ void LCD_ShowChar(uint16_t x,uint16_t y,uint8_t num,uint8_t size,uint8_t mode)
 				
 				temp<<=1;
 				y++;
-				if(y>=h){POINT_COLOR=colortemp;return;}//³¬ÇøÓòÁË
+				if(y>=h){POINT_COLOR=colortemp;return;}//è¶…åŒºåŸŸäº†
 				if((y-y0)==size)
 				{
 					y=y0;
 					x++;
-					if(x>=w){POINT_COLOR=colortemp;return;}//³¬ÇøÓòÁË
+					if(x>=w){POINT_COLOR=colortemp;return;}//è¶…åŒºåŸŸäº†
 					break;
 				}
 			}
 		}
 	}
-	else//µş¼Ó·½Ê½
+	else//å åŠ æ–¹å¼
 	{
 		for(t=0;t<size;t++)
 		{   
-			if(size==12)temp=asc2_1206[num][t];  //µ÷ÓÃ1206×ÖÌå
-			else temp=asc2_1608[num][t];		 //µ÷ÓÃ1608×ÖÌå 	                          
+			if(size==12)temp=asc2_1206[num][t];  //è°ƒç”¨1206å­—ä½“
+			else temp=asc2_1608[num][t];		 //è°ƒç”¨1608å­—ä½“ 	                          
 			for(t1=0;t1<8;t1++)
 			{			    
 				if(temp&0x80)
@@ -300,12 +300,12 @@ void LCD_ShowChar(uint16_t x,uint16_t y,uint8_t num,uint8_t size,uint8_t mode)
 				
 				temp<<=1;
 				y++;
-				if(y>=h){POINT_COLOR=colortemp;return;}//³¬ÇøÓòÁË
+				if(y>=h){POINT_COLOR=colortemp;return;}//è¶…åŒºåŸŸäº†
 				if((y-y0)==size)
 				{
 					y=y0;
 					x++;
-					if(x>=w){POINT_COLOR=colortemp;return;}//³¬ÇøÓòÁË
+					if(x>=w){POINT_COLOR=colortemp;return;}//è¶…åŒºåŸŸäº†
 					break;
 				}
 			}  	 
@@ -315,20 +315,20 @@ void LCD_ShowChar(uint16_t x,uint16_t y,uint8_t num,uint8_t size,uint8_t mode)
 	POINT_COLOR=colortemp;	    	   	 	  
 }   
 
-//ÏÔÊ¾×Ö·û´®
-//x,y:Æğµã×ø±ê
-//width,height:ÇøÓò´óĞ¡  
-//size:×ÖÌå´óĞ¡
-//*p:×Ö·û´®ÆğÊ¼µØÖ·
+//æ˜¾ç¤ºå­—ç¬¦ä¸²
+//x,y:èµ·ç‚¹åæ ‡
+//width,height:åŒºåŸŸå¤§å°  
+//size:å­—ä½“å¤§å°
+//*p:å­—ç¬¦ä¸²èµ·å§‹åœ°å€
 void LCD_ShowString(uint16_t x,uint16_t y,uint16_t width,uint16_t height,uint8_t size,uint8_t *p)
 {         
 	uint8_t x0=x;
 	width+=x;
 	height+=y;
-    while((*p<='~')&&(*p>=' '))//ÅĞ¶ÏÊÇ²»ÊÇ·Ç·¨×Ö·û!
+    while((*p<='~')&&(*p>=' '))//åˆ¤æ–­æ˜¯ä¸æ˜¯éæ³•å­—ç¬¦!
     {       
         if(x>=width){x=x0;y+=size;}
-        if(y>=height)break;//ÍË³ö
+        if(y>=height)break;//é€€å‡º
         LCD_ShowChar(x,y,*p,size,0);
         x+=size/2;
         p++;

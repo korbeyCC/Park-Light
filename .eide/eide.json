@@ -68,9 +68,60 @@
         ]
       },
       {
+        "name": "Middlewares",
+        "files": [],
+        "folders": [
+          {
+            "name": "FreeRTOS",
+            "files": [
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/croutine.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/event_groups.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/list.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/queue.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/tasks.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/timers.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c"
+              }
+            ],
+            "folders": []
+          }
+        ]
+      },
+      {
         "name": "Drivers",
         "files": [],
         "folders": [
+          {
+            "name": "CMSIS",
+            "files": [
+              {
+                "path": "Core/Src/system_stm32h7xx.c"
+              }
+            ],
+            "folders": []
+          },
           {
             "name": "STM32H7xx_HAL_Driver",
             "files": [
@@ -141,158 +192,47 @@
             "folders": []
           },
           {
-            "name": "CMSIS",
-            "files": [
-              {
-                "path": "Core/Src/system_stm32h7xx.c"
-              }
-            ],
-            "folders": []
-          }
-        ]
-      },
-      {
-        "name": "Middlewares",
-        "files": [],
-        "folders": [
-          {
-            "name": "FreeRTOS",
-            "files": [
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/croutine.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/event_groups.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/list.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/queue.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/tasks.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/timers.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c"
-              }
-            ],
-            "folders": []
-          }
-        ]
-      },
-      {
-        "name": "D:",
-        "files": [],
-        "folders": [
-          {
-            "name": "YEYY4",
+            "name": "BSP",
             "files": [],
             "folders": [
               {
-                "name": "Desktop",
-                "files": [],
-                "folders": [
+                "name": "Camera",
+                "files": [
                   {
-                    "name": "毕业设计",
-                    "files": [],
-                    "folders": [
-                      {
-                        "name": "MiniSTM32H7xx-master",
-                        "files": [],
-                        "folders": [
-                          {
-                            "name": "SDK",
-                            "files": [],
-                            "folders": [
-                              {
-                                "name": "HAL",
-                                "files": [],
-                                "folders": [
-                                  {
-                                    "name": "STM32H743",
-                                    "files": [],
-                                    "folders": [
-                                      {
-                                        "name": "12.2-MYTEST-Base by DCMI2LCD-after FreeRtos",
-                                        "files": [],
-                                        "folders": [
-                                          {
-                                            "name": "Drivers",
-                                            "files": [],
-                                            "folders": [
-                                              {
-                                                "name": "BSP",
-                                                "files": [],
-                                                "folders": [
-                                                  {
-                                                    "name": "Camera",
-                                                    "files": [
-                                                      {
-                                                        "path": "Drivers/BSP/Camera/camera.c"
-                                                      },
-                                                      {
-                                                        "path": "Drivers/BSP/Camera/ov7725.c"
-                                                      },
-                                                      {
-                                                        "path": "Drivers/BSP/Camera/ov7725_regs.c"
-                                                      }
-                                                    ],
-                                                    "folders": []
-                                                  },
-                                                  {
-                                                    "name": "ST7735",
-                                                    "files": [
-                                                      {
-                                                        "path": "Drivers/BSP/ST7735/lcd.c"
-                                                      },
-                                                      {
-                                                        "path": "Drivers/BSP/ST7735/logo.c"
-                                                      },
-                                                      {
-                                                        "path": "Drivers/BSP/ST7735/logo_128_160.c"
-                                                      },
-                                                      {
-                                                        "path": "Drivers/BSP/ST7735/logo_160_80.c"
-                                                      },
-                                                      {
-                                                        "path": "Drivers/BSP/ST7735/st7735.c"
-                                                      },
-                                                      {
-                                                        "path": "Drivers/BSP/ST7735/st7735_reg.c"
-                                                      }
-                                                    ],
-                                                    "folders": []
-                                                  }
-                                                ]
-                                              }
-                                            ]
-                                          }
-                                        ]
-                                      }
-                                    ]
-                                  }
-                                ]
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    ]
+                    "path": "Drivers/BSP/Camera/camera.c"
+                  },
+                  {
+                    "path": "Drivers/BSP/Camera/ov7725.c"
+                  },
+                  {
+                    "path": "Drivers/BSP/Camera/ov7725_regs.c"
                   }
-                ]
+                ],
+                "folders": []
+              },
+              {
+                "name": "ST7735",
+                "files": [
+                  {
+                    "path": "Drivers/BSP/ST7735/lcd.c"
+                  },
+                  {
+                    "path": "Drivers/BSP/ST7735/logo.c"
+                  },
+                  {
+                    "path": "Drivers/BSP/ST7735/logo_128_160.c"
+                  },
+                  {
+                    "path": "Drivers/BSP/ST7735/logo_160_80.c"
+                  },
+                  {
+                    "path": "Drivers/BSP/ST7735/st7735.c"
+                  },
+                  {
+                    "path": "Drivers/BSP/ST7735/st7735_reg.c"
+                  }
+                ],
+                "folders": []
               }
             ]
           }

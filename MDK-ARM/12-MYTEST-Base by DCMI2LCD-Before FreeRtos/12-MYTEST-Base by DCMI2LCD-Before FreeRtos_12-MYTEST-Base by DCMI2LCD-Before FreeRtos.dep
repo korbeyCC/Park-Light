@@ -1487,8 +1487,8 @@ I (../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim.h)(0x68C2B19E)
 I (../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim_ex.h)(0x68C2B19E)
 I (../Core/Inc/tim.h)(0x68C2B1A3)
 I (..\Drivers\BSP\Camera\ov7725.h)(0x679E2BAA)
-I (..\Drivers\BSP\ST7735\lcd.h)(0x679E2BAA)
-I (..\Drivers\BSP\ST7735\st7735.h)(0x679E2BAA)
+I (..\Drivers\BSP\ST7735\lcd.h)(0x68C5068F)
+I (..\Drivers\BSP\ST7735\st7735.h)(0x68C4EC76)
 I (..\Drivers\BSP\ST7735\st7735_reg.h)(0x679E2BAA)
 I (D:\Keil MDK5\ARM\ARMCC\include\stdio.h)(0x60252374)
 F (..\Drivers\BSP\Camera\ov7725.c)(0x679E2BAA)(--c99 --gnu -c --cpu Cortex-M7.fp.dp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ..\Drivers\BSP\Camera -I ..\Drivers\BSP\ST7735-I.\RTE\_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:\Keil MDK5\ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos\ov7725.o" --omf_browse "12-mytest-base by dcmi2lcd-before freertos\ov7725.crf" --depend "12-mytest-base by dcmi2lcd-before freertos\ov7725.d")
@@ -1531,13 +1531,13 @@ I (../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_spi_ex.h)(0x68C2B19E)
 I (../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim.h)(0x68C2B19E)
 I (../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim_ex.h)(0x68C2B19E)
 I (..\Drivers\BSP\Camera\camera.h)(0x679E2BAA)
-I (..\Drivers\BSP\Camera\ov7725_regs.h)(0x679E2BAA)
+I (..\Drivers\BSP\Camera\ov7725_regs.h)(0x68C4EC8C)
 I (D:\Keil MDK5\ARM\ARMCC\include\stdbool.h)(0x6025237C)
 F (..\Drivers\BSP\Camera\ov7725_regs.c)(0x679E2BAA)(--c99 --gnu -c --cpu Cortex-M7.fp.dp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ..\Drivers\BSP\Camera -I ..\Drivers\BSP\ST7735-I.\RTE\_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:\Keil MDK5\ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos\ov7725_regs.o" --omf_browse "12-mytest-base by dcmi2lcd-before freertos\ov7725_regs.crf" --depend "12-mytest-base by dcmi2lcd-before freertos\ov7725_regs.d")
-I (..\Drivers\BSP\Camera\ov7725_regs.h)(0x679E2BAA)
+I (..\Drivers\BSP\Camera\ov7725_regs.h)(0x68C4EC8C)
 I (D:\Keil MDK5\ARM\ARMCC\include\stdint.h)(0x6025237E)
-F (..\Drivers\BSP\ST7735\lcd.c)(0x679E2BAA)(--c99 --gnu -c --cpu Cortex-M7.fp.dp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ..\Drivers\BSP\Camera -I ..\Drivers\BSP\ST7735-I.\RTE\_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:\Keil MDK5\ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos\lcd.o" --omf_browse "12-mytest-base by dcmi2lcd-before freertos\lcd.crf" --depend "12-mytest-base by dcmi2lcd-before freertos\lcd.d")
-I (..\Drivers\BSP\ST7735\lcd.h)(0x679E2BAA)
+F (..\Drivers\BSP\ST7735\lcd.c)(0x68C4EC6E)(--c99 --gnu -c --cpu Cortex-M7.fp.dp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ..\Drivers\BSP\Camera -I ..\Drivers\BSP\ST7735-I.\RTE\_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:\Keil MDK5\ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos\lcd.o" --omf_browse "12-mytest-base by dcmi2lcd-before freertos\lcd.crf" --depend "12-mytest-base by dcmi2lcd-before freertos\lcd.d")
+I (..\Drivers\BSP\ST7735\lcd.h)(0x68C5068F)
 I (../Core/Inc/main.h)(0x68C2B1A3)
 I (../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal.h)(0x68C2B19E)
 I (../Core/Inc/stm32h7xx_hal_conf.h)(0x68C2B1A3)
@@ -1575,10 +1575,10 @@ I (../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_spi.h)(0x68C2B19E)
 I (../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_spi_ex.h)(0x68C2B19E)
 I (../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim.h)(0x68C2B19E)
 I (../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim_ex.h)(0x68C2B19E)
-I (..\Drivers\BSP\ST7735\st7735.h)(0x679E2BAA)
+I (..\Drivers\BSP\ST7735\st7735.h)(0x68C4EC76)
 I (..\Drivers\BSP\ST7735\st7735_reg.h)(0x679E2BAA)
 I (D:\Keil MDK5\ARM\ARMCC\include\stdio.h)(0x60252374)
-I (..\Drivers\BSP\ST7735\font.h)(0x679E2BAA)
+I (..\Drivers\BSP\ST7735\font.h)(0x68C4EC7B)
 I (../Core/Inc/spi.h)(0x68C2B1A3)
 I (../Core/Inc/tim.h)(0x68C2B1A3)
 F (..\Drivers\BSP\ST7735\logo.c)(0x679E2BAA)(--c99 --gnu -c --cpu Cortex-M7.fp.dp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ..\Drivers\BSP\Camera -I ..\Drivers\BSP\ST7735-I.\RTE\_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:\Keil MDK5\ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos\logo.o" --omf_browse "12-mytest-base by dcmi2lcd-before freertos\logo.crf" --depend "12-mytest-base by dcmi2lcd-before freertos\logo.d")
@@ -1587,8 +1587,8 @@ F (..\Drivers\BSP\ST7735\logo_128_160.c)(0x679E2BAA)(--c99 --gnu -c --cpu Cortex
 I (D:\Keil MDK5\ARM\ARMCC\include\stdlib.h)(0x60252374)
 F (..\Drivers\BSP\ST7735\logo_160_80.c)(0x679E2BAA)(--c99 --gnu -c --cpu Cortex-M7.fp.dp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ..\Drivers\BSP\Camera -I ..\Drivers\BSP\ST7735-I.\RTE\_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:\Keil MDK5\ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos\logo_160_80.o" --omf_browse "12-mytest-base by dcmi2lcd-before freertos\logo_160_80.crf" --depend "12-mytest-base by dcmi2lcd-before freertos\logo_160_80.d")
 I (D:\Keil MDK5\ARM\ARMCC\include\stdlib.h)(0x60252374)
-F (..\Drivers\BSP\ST7735\st7735.c)(0x679E2BAA)(--c99 --gnu -c --cpu Cortex-M7.fp.dp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ..\Drivers\BSP\Camera -I ..\Drivers\BSP\ST7735-I.\RTE\_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:\Keil MDK5\ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos\st7735.o" --omf_browse "12-mytest-base by dcmi2lcd-before freertos\st7735.crf" --depend "12-mytest-base by dcmi2lcd-before freertos\st7735.d")
-I (..\Drivers\BSP\ST7735\st7735.h)(0x679E2BAA)
+F (..\Drivers\BSP\ST7735\st7735.c)(0x68C4EC72)(--c99 --gnu -c --cpu Cortex-M7.fp.dp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ..\Drivers\BSP\Camera -I ..\Drivers\BSP\ST7735-I.\RTE\_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:\Keil MDK5\ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos\st7735.o" --omf_browse "12-mytest-base by dcmi2lcd-before freertos\st7735.crf" --depend "12-mytest-base by dcmi2lcd-before freertos\st7735.d")
+I (..\Drivers\BSP\ST7735\st7735.h)(0x68C4EC76)
 I (..\Drivers\BSP\ST7735\st7735_reg.h)(0x679E2BAA)
 I (D:\Keil MDK5\ARM\ARMCC\include\stdint.h)(0x6025237E)
 I (D:\Keil MDK5\ARM\ARMCC\include\stddef.h)(0x6025237E)

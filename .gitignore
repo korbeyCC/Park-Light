@@ -1,3 +1,24 @@
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.d
+*.axf
+*.iex
+*.dep
+*.dbg
+*.crf
+*.htm
+*.lnp
+*.sct
+
+# IDE specific files
+*.uvgui.*
+*.uvguix.*
+
 # dot files
 /.vscode/launch.json
 /.settings
@@ -13,3 +34,9 @@
 # eide template
 *.ept
 *.eide-template
+.eide/eide.json
+MDK-ARM/12-MYTEST-Base by DCMI2LCD-Before FreeRtos.uvguix.YEYY4
+MDK-ARM/12-MYTEST-Base by DCMI2LCD-Before FreeRtos.uvprojx
+MDK-ARM/12-MYTEST-Base by DCMI2LCD-Before FreeRtos/12-MYTEST-Base by DCMI2LCD-Before FreeRtos.build_log.htm
+MDK-ARM/12-MYTEST-Base by DCMI2LCD-Before FreeRtos.uvoptx
+.gitignore

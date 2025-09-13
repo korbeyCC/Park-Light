@@ -627,7 +627,7 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>Drivers\BSP\Camera</GroupName>
+          <GroupName>Drivers/BSP/Camera</GroupName>
           <Files>
             <File>
               <FileName>camera.c</FileName>
@@ -647,7 +647,7 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>Drivers\BSP\ST7735</GroupName>
+          <GroupName>Drivers/BSP/ST7735</GroupName>
           <Files>
             <File>
               <FileName>lcd.c</FileName>

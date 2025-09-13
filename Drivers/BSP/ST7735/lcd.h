@@ -1,33 +1,36 @@
 #ifndef __LCD_H
-#define __LCD_H		
+#define __LCD_H
 
 #include "main.h"
 #include "st7735.h"
 #include <stdio.h>
 
-#define WHITE         	 0xFFFF
-#define BLACK         	 0x0000	  
-#define BLUE         	 0x001F  
-#define BRED             0XF81F
-#define GRED 			 0XFFE0
-#define GBLUE			 0X07FF
-#define RED           	 0xF800
-#define MAGENTA       	 0xF81F
-#define GREEN         	 0x07E0
-#define CYAN          	 0x7FFF
-#define YELLOW        	 0xFFE0
-#define BROWN 			 0XBC40 //×ØÉ«
-#define BRRED 			 0XFC07 //×ØºìÉ«
-#define GRAY  			 0X8430 //»ÒÉ«
-#define DARKBLUE      	 0X01CF	//ÉîÀ¶É«
-#define LIGHTBLUE      	 0X7D7C	//Ç³À¶É«  
-#define GRAYBLUE       	 0X5458 //»ÒÀ¶É«
+// å±å¹•ç±»å‹å®šä¹‰ - ä½¿ç”¨0.96å¯¸å±å¹•
+#define TFT96    // 0.96å¯¸å±å¹• (160x80)
+
+#define WHITE     0xFFFF
+#define BLACK     0x0000
+#define BLUE      0x001F
+#define BRED      0XF81F
+#define GRED      0XFFE0
+#define GBLUE     0X07FF
+#define RED       0xF800
+#define MAGENTA   0xF81F
+#define GREEN     0x07E0
+#define CYAN      0x7FFF
+#define YELLOW    0xFFE0
+#define BROWN     0XBC40 // æ£•è‰²
+#define BRRED     0XFC07 // æ£•çº¢è‰²
+#define GRAY      0X8430 // ç°è‰²
+#define DARKBLUE  0X01CF // æ·±è“è‰²
+#define LIGHTBLUE 0X7D7C // æµ…è“è‰²
+#define GRAYBLUE  0X5458 // ç°è“è‰²
 
 extern ST7735_Object_t st7735_pObj;
 extern uint32_t st7735_id;
 
-extern uint16_t POINT_COLOR;	//»­±ÊÑÕÉ«
-extern uint16_t BACK_COLOR;  //±³¾°É« 
+extern uint16_t POINT_COLOR; // ç”»ç¬”é¢œè‰²
+extern uint16_t BACK_COLOR;  // èƒŒæ™¯è‰²
 
 void LCD_Test(void);
 void LCD_SetBrightness(uint32_t Brightness);
@@ -37,9 +40,9 @@ uint8_t LCD_SoftPWMIsEnable(void);
 void LCD_SoftPWMCtrlInit(void);
 void LCD_SoftPWMCtrlDeInit(void);
 void LCD_SoftPWMCtrlRun(void);
-void LCD_Light(uint32_t Brightness_Dis,uint32_t time);
-void LCD_ShowChar(uint16_t x,uint16_t y,uint8_t num,uint8_t size,uint8_t mode);
-void LCD_ShowString(uint16_t x,uint16_t y,uint16_t width,uint16_t height,uint8_t size,uint8_t *p);
+void LCD_Light(uint32_t Brightness_Dis, uint32_t time);
+void LCD_ShowChar(uint16_t x, uint16_t y, uint8_t num, uint8_t size, uint8_t mode);
+void LCD_ShowString(uint16_t x, uint16_t y, uint16_t width, uint16_t height, uint8_t size, uint8_t *p);
 extern ST7735_Ctx_t ST7735Ctx;
 
-#endif  
+#endif
