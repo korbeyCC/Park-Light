@@ -48,3 +48,4 @@
 12-mytest-base by dcmi2lcd-before freertos\freertos.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim_ex.h
 12-mytest-base by dcmi2lcd-before freertos\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h
 12-mytest-base by dcmi2lcd-before freertos\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h
+12-mytest-base by dcmi2lcd-before freertos\freertos.o: ../Core/Inc/gpio.h

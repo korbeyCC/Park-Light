@@ -1,5 +1,4 @@
 12-mytest-base by dcmi2lcd-before freertos\main.o: ../Core/Src/main.c
-12-mytest-base by dcmi2lcd-before freertos\main.o: ..\Drivers\BSP\ST7735\lcd.h
 12-mytest-base by dcmi2lcd-before freertos\main.o: ../Core/Inc/main.h
 12-mytest-base by dcmi2lcd-before freertos\main.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal.h
 12-mytest-base by dcmi2lcd-before freertos\main.o: ../Core/Inc/stm32h7xx_hal_conf.h
@@ -38,9 +37,6 @@
 12-mytest-base by dcmi2lcd-before freertos\main.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_spi_ex.h
 12-mytest-base by dcmi2lcd-before freertos\main.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim.h
 12-mytest-base by dcmi2lcd-before freertos\main.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim_ex.h
-12-mytest-base by dcmi2lcd-before freertos\main.o: ..\Drivers\BSP\ST7735\st7735.h
-12-mytest-base by dcmi2lcd-before freertos\main.o: ..\Drivers\BSP\ST7735\st7735_reg.h
-12-mytest-base by dcmi2lcd-before freertos\main.o: D:\Keil MDK5\ARM\ARMCC\Bin\..\include\stdio.h
 12-mytest-base by dcmi2lcd-before freertos\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h
 12-mytest-base by dcmi2lcd-before freertos\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
 12-mytest-base by dcmi2lcd-before freertos\main.o: ../Core/Inc/FreeRTOSConfig.h
@@ -58,3 +54,7 @@
 12-mytest-base by dcmi2lcd-before freertos\main.o: ../Core/Inc/spi.h
 12-mytest-base by dcmi2lcd-before freertos\main.o: ../Core/Inc/tim.h
 12-mytest-base by dcmi2lcd-before freertos\main.o: ../Core/Inc/gpio.h
+12-mytest-base by dcmi2lcd-before freertos\main.o: ..\Drivers\BSP\ST7735\lcd.h
+12-mytest-base by dcmi2lcd-before freertos\main.o: ..\Drivers\BSP\ST7735\st7735.h
+12-mytest-base by dcmi2lcd-before freertos\main.o: ..\Drivers\BSP\ST7735\st7735_reg.h
+12-mytest-base by dcmi2lcd-before freertos\main.o: D:\Keil MDK5\ARM\ARMCC\Bin\..\include\stdio.h
