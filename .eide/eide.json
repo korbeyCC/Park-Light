@@ -254,7 +254,7 @@
   "targets": {
     "12-MYTEST-Base by DCMI2LCD-Before FreeRtos": {
       "excludeList": [],
-      "toolchain": "AC5",
+      "toolchain": "AC6",
       "compileConfig": {
         "cpuType": "Cortex-M7",
         "archExtensions": "",
@@ -280,7 +280,7 @@
                 "startAddr": "0x24000000",
                 "size": "0x80000"
               },
-              "isChecked": false,
+              "isChecked": true,
               "noInit": false
             }
           ],
@@ -386,18 +386,17 @@
           "beforeBuildTasks": [],
           "afterBuildTasks": [],
           "global": {
-            "use-microLIB": false,
+            "use-microLIB": true,
             "output-debug-info": "enable"
           },
           "c/cpp-compiler": {
             "optimization": "level-0",
             "language-c": "c99",
             "language-cpp": "c++11",
-            "link-time-optimization": false
+            "warnings": "ac5-like-warnings"
           },
           "asm-compiler": {
-            "$use": "asm-auto",
-            "misc-controls": ""
+            "$use": "asm-auto"
           },
           "linker": {
             "$outputTaskExcludes": [
