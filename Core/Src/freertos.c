@@ -57,12 +57,14 @@
 
 // 相机相关变量
 volatile uint8_t DCMI_FrameIsReady = 0; // 帧就绪标志
-static uint16_t pic[128][160];          // 图像缓冲区，根据TFT96屏幕尺寸
-static uint16_t FrameWidth  = 160;      // 帧宽度
-static uint16_t FrameHeight = 128;      // 帧高度
-static uint32_t Camera_FPS  = 0;        // 相机FPS
-static uint32_t fps_counter = 0;        // FPS计数器
-static uint32_t last_tick   = 0;        // 上次更新时间
+// 完全模拟裸机环境，使用最简单的缓冲区定义
+static uint16_t pic[160][120]; // FRAMESIZE_QQVGA: 160宽 x 128高
+
+static uint16_t FrameWidth  = 160; // 帧宽度
+static uint16_t FrameHeight = 120; // 帧高度
+static uint32_t Camera_FPS  = 0;   // 相机FPS
+static uint32_t fps_counter = 0;   // FPS计数器
+static uint32_t last_tick   = 0;   // 上次更新时间
 
 /* USER CODE END Variables */
 /* Definitions for defaultTask */
@@ -178,6 +180,7 @@ void HAL_DCMI_FrameEventCallback(DCMI_HandleTypeDef *hdcmi)
 {
     DCMI_FrameIsReady = 1;
     fps_counter++;
+    // 移除所有缓存操作，完全模拟裸机环境
 }
 
 /**
@@ -223,8 +226,8 @@ void StartLcdDisplayTask(void *argument)
         osDelay(50); // 减少等待时间
     }
 
-    /* 启动DCMI连续采集 */
-    HAL_DCMI_Start_DMA(&hdcmi, DCMI_MODE_CONTINUOUS, (uint32_t)&pic, FrameWidth * FrameHeight * 2 / 4);
+    /* 启动DCMI连续采集 - 使用最简单的方式 */
+    HAL_DCMI_Start_DMA(&hdcmi, DCMI_MODE_CONTINUOUS, (uint32_t)pic, FrameWidth * FrameHeight / 2);
 
     last_tick = HAL_GetTick();
 
@@ -235,14 +238,14 @@ void StartLcdDisplayTask(void *argument)
             /* 立即清除标志，避免重复处理 */
             DCMI_FrameIsReady = 0;
 
-/* 显示图像到LCD - 关键修复：确保数据同步 */
+            // 移除所有缓存操作，完全模拟裸机环境
+
+/* 显示图像到LCD - 使用最简单的缓冲区访问 */
 #ifdef TFT96
-            /* 等待确保帧数据稳定 */
-            osDelay(1);
+            /* 使用简单的数组索引 */
             ST7735_FillRGBRect(&st7735_pObj, 0, 0, (uint8_t *)&pic[20][0], ST7735Ctx.Width, 80);
 #elif TFT18
-            /* 等待确保帧数据稳定 */
-            osDelay(1);
+            /* 使用简单的数组索引 */
             ST7735_FillRGBRect(&st7735_pObj, 0, 0, (uint8_t *)&pic[0][0], ST7735Ctx.Width, ST7735Ctx.Height);
 #endif
 

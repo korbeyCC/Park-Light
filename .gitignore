@@ -1,5 +1,10 @@
+# =============================================================================
+# STM32H7 FreeRTOS Project - .gitignore Configuration
+# =============================================================================
 
-
+# =============================================================================
+# 编译输出文件 (Compilation Output Files)
+# =============================================================================
 *.obj
 *.elf
 *.bin
@@ -17,51 +22,70 @@
 *.sct
 *.idx
 *.o
-*.ept
-*.MP4
+*.su
+*.i
+*.s
+*.ii
+*.bc
 
-# IDE specific files
+# =============================================================================
+# IDE配置文件 (IDE Configuration Files)
+# =============================================================================
+# Keil MDK-ARM
 *.uvgui.*
 *.uvguix.*
+*.uvoptx
+*.uvprojx.bak
 
-# dot files
+# VS Code
 /.vscode/launch.json
 /.settings
+
+# EIDE Plugin
 /.eide/log
 /.eide.usr.ctx.json
+.eide/eide.json
+.eide/eide.yml
 
-# project out
+# =============================================================================
+# 项目输出目录 (Project Output Directories)
+# =============================================================================
 /build
 /bin
 /obj
 /out
 
-# eide template
-*.ept
-*.eide-template
-.eide/eide.json
-
-# MDK-ARM specific ignores
+# =============================================================================
+# MDK-ARM项目特定文件 (MDK-ARM Project Specific)
+# =============================================================================
+# 用户特定的项目配置
 MDK-ARM/12-MYTEST-Base by DCMI2LCD-Before FreeRtos.uvguix.YEYY4
 MDK-ARM/12-MYTEST-Base by DCMI2LCD-Before FreeRtos.uvprojx
+
+# MDK-ARM生成的目录和文件
 MDK-ARM/**/RTE/
-MDK-ARM/**/*.uvoptx
-MDK-ARM/**/*.uvprojx.bak
 MDK-ARM/**/DebugConfig/
 MDK-ARM/**/Listings/
 MDK-ARM/**/Objects/
 
-# CMSIS package cache and temporary files
+# =============================================================================
+# CMSIS和包管理 (CMSIS & Package Management)
+# =============================================================================
 .cmsis/
 *.pack
+*.ept
+*.eide-template
 
-# Windows specific
+# =============================================================================
+# 系统和临时文件 (System & Temporary Files)
+# =============================================================================
+# Windows系统文件
 Thumbs.db
 ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 
-# Temporary files
+# 临时文件
 *.tmp
 *.temp
 *.log
@@ -70,13 +94,20 @@ $RECYCLE.BIN/
 *.swo
 *~
 
-# Editor backup files
+# 编辑器备份文件
 *.orig
 *.rej
 
-# Compiler and linker specific
-*.su
-*.i
-*.s
-*.ii
-*.bc
+# =============================================================================
+# 多媒体文件 (Media Files)
+# =============================================================================
+*.MP4
+*.mp4
+*.avi
+*.mov
+*.wmv
+
+# =============================================================================
+# 项目特定文件 (Project Specific Files)
+# =============================================================================
+# 如果有其他项目特定的忽略文件，请在此处添加

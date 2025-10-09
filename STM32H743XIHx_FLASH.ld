@@ -10,8 +10,9 @@ _Min_Stack_Size = 0x1000; /* required amount of stack */
 /* Memories definition */
 MEMORY
 {
-  RAM    (xrw)    : ORIGIN = 0x20000000,   LENGTH = 128K
-  FLASH    (rx)    : ORIGIN = 0x8000000,   LENGTH = 2048K
+  RAM      (xrw)    : ORIGIN = 0x20000000,   LENGTH = 128K
+  FLASH    (rx)     : ORIGIN = 0x8000000,    LENGTH = 2048K
+  AXI_SRAM (xrw)    : ORIGIN = 0x24000000,   LENGTH = 512K
 }
 
 /* Sections */
@@ -127,6 +128,17 @@ SECTIONS
     _ebss = .;         /* define a global symbol at bss end */
     __bss_end__ = _ebss;
   } >RAM
+
+  /* AXI SRAM section for camera frame buffer */
+  .axi_sram :
+  {
+    . = ALIGN(32);
+    _saxi_sram = .;
+    *(.axi_sram)
+    *(.axi_sram*)
+    . = ALIGN(32);
+    _eaxi_sram = .;
+  } >AXI_SRAM
 
   /* User_heap_stack section, used to check that there is enough "RAM" Ram  type memory left */
   ._user_heap_stack :
