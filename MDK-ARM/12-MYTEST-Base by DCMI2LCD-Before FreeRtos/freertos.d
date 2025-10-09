@@ -40,4 +40,7 @@
   ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_tim_ex.h \
   ..\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os.h \
   ..\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os2.h \
-  ..\Core\Inc\gpio.h
+  ..\Core\Inc\gpio.h ..\Drivers\BSP\ST7735\lcd.h \
+  ..\Drivers\BSP\ST7735\st7735.h ..\Drivers\BSP\ST7735\st7735_reg.h \
+  ..\Drivers\BSP\Camera\camera.h ..\Core\Inc\dcmi.h ..\Core\Inc\i2c.h \
+  ..\Core\Inc\spi.h ..\Core\Inc\tim.h

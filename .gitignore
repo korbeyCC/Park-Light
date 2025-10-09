@@ -18,6 +18,7 @@
 *.idx
 *.o
 *.ept
+*.MP4
 
 # IDE specific files
 *.uvgui.*

@@ -294,6 +294,16 @@
               },
               "isChecked": true,
               "isStartup": true
+            },
+            {
+              "tag": "IROM",
+              "id": 2,
+              "mem": {
+                "startAddr": "0x90000000",
+                "size": "0x1000000"
+              },
+              "isChecked": false,
+              "isStartup": false
             }
           ]
         },

@@ -1,7 +1,7 @@
 Dependencies for Project '12-MYTEST-Base by DCMI2LCD-Before FreeRtos', Target '12-MYTEST-Base by DCMI2LCD-Before FreeRtos': (DO NOT MODIFY !)
 CompilerVersion: 6230000::V6.23::ARMCLANG
-F (startup_stm32h743xx.s)(0x68D138D4)(--cpu Cortex-M7.fp.dp -g --pd "__MICROLIB SETA 1" --diag_suppress=A1950W -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:\Keil MDK5\ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include"--pd "__UVISION_VERSION SETA 542"--pd "STM32H743xx SETA 1"--pd "_RTE_ SETA 1"--list startup_stm32h743xx.lst--xref -o "12-mytest-base by dcmi2lcd-before freertos\startup_stm32h743xx.o"--depend "12-mytest-base by dcmi2lcd-before freertos\startup_stm32h743xx.d")
-F (../Core/Src/main.c)(0x68C51253)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/main.o" -MMD)
+F (startup_stm32h743xx.s)(0x68D63A46)(--cpu Cortex-M7.fp.dp -g --pd "__MICROLIB SETA 1" --diag_suppress=A1950W -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:\Keil MDK5\ARM\Packs\ARM\CMSIS\6.1.0\CMSIS\Core\Include"--pd "__UVISION_VERSION SETA 542"--pd "STM32H743xx SETA 1"--pd "_RTE_ SETA 1"--list startup_stm32h743xx.lst--xref -o "12-mytest-base by dcmi2lcd-before freertos\startup_stm32h743xx.o"--depend "12-mytest-base by dcmi2lcd-before freertos\startup_stm32h743xx.d")
+F (../Core/Src/main.c)(0x68D75C9B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/main.o" -MMD)
 I (..\Core\Inc\main.h)(0x68C2B1A3)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x68C2B19E)
 I (..\Core\Inc\stm32h7xx_hal_conf.h)(0x68C2B1A3)
@@ -38,7 +38,7 @@ I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
-I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
@@ -49,8 +49,8 @@ I (..\Core\Inc\i2c.h)(0x68C2B1A2)
 I (..\Core\Inc\spi.h)(0x68C2B1A3)
 I (..\Core\Inc\tim.h)(0x68C2B1A3)
 I (..\Core\Inc\gpio.h)(0x68C2B1A1)
-I (..\Drivers\BSP\ST7735\lcd.h)(0x68C50F26)
-I (..\Drivers\BSP\ST7735\st7735.h)(0x68C4EC76)
+I (..\Drivers\BSP\ST7735\lcd.h)(0x68D63A46)
+I (..\Drivers\BSP\ST7735\st7735.h)(0x68D63A46)
 I (..\Drivers\BSP\ST7735\st7735_reg.h)(0x679E2BAA)
 F (../Core/Src/gpio.c)(0x68C2B1A0)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/gpio.o" -MMD)
 I (..\Core\Inc\gpio.h)(0x68C2B1A1)
@@ -84,13 +84,13 @@ I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_spi.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_spi_ex.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_tim.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_tim_ex.h)(0x68C2B19E)
-F (../Core/Src/freertos.c)(0x68C53FF9)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/freertos.o" -MMD)
+F (../Core/Src/freertos.c)(0x68E70778)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/freertos.o" -MMD)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x68C2B135)
 I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
-I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
@@ -127,6 +127,14 @@ I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_tim_ex.h)(0x68C2B19E)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os2.h)(0x68C2B135)
 I (..\Core\Inc\gpio.h)(0x68C2B1A1)
+I (..\Drivers\BSP\ST7735\lcd.h)(0x68D63A46)
+I (..\Drivers\BSP\ST7735\st7735.h)(0x68D63A46)
+I (..\Drivers\BSP\ST7735\st7735_reg.h)(0x679E2BAA)
+I (..\Drivers\BSP\Camera\camera.h)(0x68E70754)
+I (..\Core\Inc\dcmi.h)(0x68C2B1A2)
+I (..\Core\Inc\i2c.h)(0x68C2B1A2)
+I (..\Core\Inc\spi.h)(0x68C2B1A3)
+I (..\Core\Inc\tim.h)(0x68C2B1A3)
 F (../Core/Src/dcmi.c)(0x68C2B1A2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/dcmi.o" -MMD)
 I (..\Core\Inc\dcmi.h)(0x68C2B1A2)
 I (..\Core\Inc\main.h)(0x68C2B1A3)
@@ -386,7 +394,7 @@ I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
-I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
@@ -397,7 +405,7 @@ I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
-I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
@@ -409,7 +417,7 @@ I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
-I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
 F (../Middlewares/Third_Party/FreeRTOS/Source/queue.c)(0x68C2B135)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/queue.o" -MMD)
@@ -418,7 +426,7 @@ I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
-I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
@@ -429,7 +437,7 @@ I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
-I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
@@ -440,7 +448,7 @@ I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
-I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
@@ -452,7 +460,7 @@ I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
-I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
@@ -467,7 +475,7 @@ I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
-I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
@@ -512,17 +520,17 @@ I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
-I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
-F (../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c)(0x68C2B135)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/port.o" -MMD)
+F (../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c)(0x68D63A46)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/port.o" -MMD)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x68C2B135)
 I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
-I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x68C2B135)
 I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
@@ -1186,8 +1194,8 @@ I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_spi.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_spi_ex.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_tim.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_tim_ex.h)(0x68C2B19E)
-F (..\Drivers\BSP\Camera\camera.c)(0x68C3ED1B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/camera.o" -MMD)
-I (..\Drivers\BSP\Camera\camera.h)(0x679E2BAA)
+F (..\Drivers\BSP\Camera\camera.c)(0x68E70744)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/camera.o" -MMD)
+I (..\Drivers\BSP\Camera\camera.h)(0x68E70754)
 I (..\Core\Inc\main.h)(0x68C2B1A3)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x68C2B19E)
 I (..\Core\Inc\stm32h7xx_hal_conf.h)(0x68C2B1A3)
@@ -1218,10 +1226,21 @@ I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_spi.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_spi_ex.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_tim.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_tim_ex.h)(0x68C2B19E)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x68C2B135)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os2.h)(0x68C2B135)
 I (..\Core\Inc\tim.h)(0x68C2B1A3)
 I (..\Drivers\BSP\Camera\ov7725.h)(0x679E2BAA)
-I (..\Drivers\BSP\ST7735\lcd.h)(0x68C50F26)
-I (..\Drivers\BSP\ST7735\st7735.h)(0x68C4EC76)
+I (..\Drivers\BSP\ST7735\lcd.h)(0x68D63A46)
+I (..\Drivers\BSP\ST7735\st7735.h)(0x68D63A46)
 I (..\Drivers\BSP\ST7735\st7735_reg.h)(0x679E2BAA)
 F (..\Drivers\BSP\Camera\ov7725.c)(0x679E2BAA)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/ov7725.o" -MMD)
 I (..\Drivers\BSP\Camera\ov7725.h)(0x679E2BAA)
@@ -1255,12 +1274,23 @@ I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_spi.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_spi_ex.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_tim.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_tim_ex.h)(0x68C2B19E)
-I (..\Drivers\BSP\Camera\camera.h)(0x679E2BAA)
-I (..\Drivers\BSP\Camera\ov7725_regs.h)(0x68C4EC8C)
+I (..\Drivers\BSP\Camera\camera.h)(0x68E70754)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x68C2B135)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os2.h)(0x68C2B135)
+I (..\Drivers\BSP\Camera\ov7725_regs.h)(0x68D63A46)
 F (..\Drivers\BSP\Camera\ov7725_regs.c)(0x679E2BAA)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/ov7725_regs.o" -MMD)
-I (..\Drivers\BSP\Camera\ov7725_regs.h)(0x68C4EC8C)
-F (..\Drivers\BSP\ST7735\lcd.c)(0x68C510B8)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/lcd.o" -MMD)
-I (..\Drivers\BSP\ST7735\lcd.h)(0x68C50F26)
+I (..\Drivers\BSP\Camera\ov7725_regs.h)(0x68D63A46)
+F (..\Drivers\BSP\ST7735\lcd.c)(0x68E7075F)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/lcd.o" -MMD)
+I (..\Drivers\BSP\ST7735\lcd.h)(0x68D63A46)
 I (..\Core\Inc\main.h)(0x68C2B1A3)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x68C2B19E)
 I (..\Core\Inc\stm32h7xx_hal_conf.h)(0x68C2B1A3)
@@ -1291,16 +1321,27 @@ I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_spi.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_spi_ex.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_tim.h)(0x68C2B19E)
 I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_tim_ex.h)(0x68C2B19E)
-I (..\Drivers\BSP\ST7735\st7735.h)(0x68C4EC76)
+I (..\Drivers\BSP\ST7735\st7735.h)(0x68D63A46)
 I (..\Drivers\BSP\ST7735\st7735_reg.h)(0x679E2BAA)
-I (..\Drivers\BSP\ST7735\font.h)(0x68C4EC7B)
+I (..\Drivers\BSP\ST7735\font.h)(0x68D63A46)
 I (..\Core\Inc\spi.h)(0x68C2B1A3)
 I (..\Core\Inc\tim.h)(0x68C2B1A3)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h)(0x68C2B135)
+I (..\Core\Inc\FreeRTOSConfig.h)(0x68C2B1A2)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x68D63A46)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\task.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\include\list.h)(0x68C2B135)
+I (..\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os2.h)(0x68C2B135)
 F (..\Drivers\BSP\ST7735\logo.c)(0x679E2BAA)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/logo.o" -MMD)
 F (..\Drivers\BSP\ST7735\logo_128_160.c)(0x679E2BAA)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/logo_128_160.o" -MMD)
 F (..\Drivers\BSP\ST7735\logo_160_80.c)(0x679E2BAA)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/logo_160_80.o" -MMD)
-F (..\Drivers\BSP\ST7735\st7735.c)(0x68C4EC72)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/st7735.o" -MMD)
-I (..\Drivers\BSP\ST7735\st7735.h)(0x68C4EC76)
+F (..\Drivers\BSP\ST7735\st7735.c)(0x68D63A46)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/st7735.o" -MMD)
+I (..\Drivers\BSP\ST7735\st7735.h)(0x68D63A46)
 I (..\Drivers\BSP\ST7735\st7735_reg.h)(0x679E2BAA)
 F (..\Drivers\BSP\ST7735\st7735_reg.c)(0x679E2BAA)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include -I ../Drivers/BSP/Camera -I ../Drivers/BSP/ST7735-I./RTE/_12-MYTEST-Base_by_DCMI2LCD-Before_FreeRtos-I"D:/Keil MDK5/ARM/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include"-D__UVISION_VERSION="542" -DSTM32H743xx -D_RTE_ -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx-o "12-mytest-base by dcmi2lcd-before freertos/st7735_reg.o" -MMD)
 I (..\Drivers\BSP\ST7735\st7735_reg.h)(0x679E2BAA)

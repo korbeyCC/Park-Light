@@ -100,6 +100,9 @@ int main(void)
     MX_TIM1_Init();
     /* USER CODE BEGIN 2 */
 
+    /* 初始化LCD背光PWM控制 */
+    LCD_SoftPWMCtrlInit();
+
     /* USER CODE END 2 */
 
     /* Init scheduler */

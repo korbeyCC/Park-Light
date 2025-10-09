@@ -1,0 +1,42 @@
+feat(camera): 集成相机LCD显示功能并尝试修复画面滚动问题
+
+## 功能改进
+- 添加FreeRTOS延时替代HAL_Delay，提升多线程环境兼容性
+- 新增LCD显示任务实现屏幕图像实时刷新与帧率显示
+- 增加DCMI帧事件中断回调，处理帧就绪标志与FPS统计
+- 集成键盘按键检测启动相机采集，增强交互体验
+- 优化Camera驱动代码风格及I2C通讯错误处理
+- 调整XCLK时钟输出配置，避免LCD背光PWM冲突
+- 初始化LCD背光软PWM控制，提升显示稳定性
+- 更新ST7735显示测试信息，显示自定义版本标识
+- 修改工程配置文件，新增IROM存储区域配置
+
+## 已知问题修复尝试
+- **LCD垂直滚动问题**: 画面在每一帧中发生垂直位移，表现为恒定速度"向上滚动"
+  * 问题特征: 连续且可预测的滚动，不是随机像素错乱
+  * 疑似原因: 显示控制器在垂直时序上错位，或framebuffer起始地址偏移
+  * 已采取措施: 
+    - 将lcd.c中的`#define delay_ms HAL_Delay`改为`#define delay_ms osDelay`
+    - 将camera.h中的`#define Camera_delay HAL_Delay`改为`#define Camera_delay osDelay`
+    - 将camera.c中Camera_Reset函数的HAL_Delay(100)改为osDelay(100)
+    - 在帧处理前添加osDelay(1)确保数据同步稳定
+    - 减少LED闪烁频率避免过度占用CPU资源
+  * 状态: 需要进一步调试DCMI与LCD时序同步问题
+
+## 技术细节
+- FreeRTOS任务优先级: LCD显示任务与默认任务均为Normal优先级
+- DCMI DMA连续采集模式，帧就绪通过volatile标志通知
+- LCD刷新采用轮询方式，避免阻塞其他任务调度
+- 延时函数统一使用osDelay，确保任务可被调度器正确管理
+
+## 测试环境
+- MCU: STM32H743
+- LCD: ST7735 (0.96寸/1.8寸可选)
+- Camera: OV7725
+- RTOS: FreeRTOS with CMSIS-RTOS v2 API
+- 编译器: Arm Compiler 6 (AC6)
+
+## 下一步计划
+- 调试DCMI帧同步机制，解决LCD垂直滚动问题
+- 优化帧缓冲区管理，确保数据一致性
+- 分析LCD显示时序参数，排除硬件时序冲突

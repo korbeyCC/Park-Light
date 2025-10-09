@@ -3,6 +3,9 @@
 #include "spi.h"
 #include "tim.h"
 
+/* FreeRTOS头文件 */
+#include "cmsis_os.h"
+
 // SPI显示屏接口
 // LCD_RST
 #define LCD_RST_SET
@@ -14,9 +17,10 @@
 #define LCD_CS_SET   HAL_GPIO_WritePin(LCD_CS_GPIO_Port, LCD_CS_Pin, GPIO_PIN_SET)
 #define LCD_CS_RESET HAL_GPIO_WritePin(LCD_CS_GPIO_Port, LCD_CS_Pin, GPIO_PIN_RESET)
 // SPI Driver
-#define SPI      spi4
-#define SPI_Drv  (&hspi4)
-#define delay_ms HAL_Delay
+#define SPI     spi4
+#define SPI_Drv (&hspi4)
+// 修复：在FreeRTOS环境中使用osDelay替代HAL_Delay
+#define delay_ms osDelay
 #define get_tick HAL_GetTick
 // LCD_Brightness timer
 #define LCD_Brightness_timer   &htim1
@@ -93,7 +97,7 @@ void LCD_Test(void)
 
     ST7735_LCD_Driver.FillRect(&st7735_pObj, 0, 0, ST7735Ctx.Width, ST7735Ctx.Height, BLACK);
 
-    sprintf((char *)&text, "WeAct Studio");
+    sprintf((char *)&text, "MYTEST V1.0");
     LCD_ShowString(4, 4, ST7735Ctx.Width, 16, 16, text);
     sprintf((char *)&text, "STM32H7xx 0x%X", HAL_GetDEVID());
     LCD_ShowString(4, 22, ST7735Ctx.Width, 16, 16, text);
