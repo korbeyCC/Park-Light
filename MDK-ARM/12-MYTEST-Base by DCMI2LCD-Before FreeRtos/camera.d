@@ -1,46 +1,34 @@
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ..\Drivers\BSP\Camera\camera.c
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ..\Drivers\BSP\Camera\camera.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Core/Inc/main.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Core/Inc/stm32h7xx_hal_conf.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_rcc.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_def.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/CMSIS/Device/ST/STM32H7xx/Include/stm32h7xx.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/CMSIS/Device/ST/STM32H7xx/Include/stm32h743xx.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/CMSIS/Include/core_cm7.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: D:\Keil MDK5\ARM\ARMCC\Bin\..\include\stdint.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/CMSIS/Include/cmsis_version.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/CMSIS/Include/mpu_armv7.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/CMSIS/Device/ST/STM32H7xx/Include/system_stm32h7xx.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: D:\Keil MDK5\ARM\ARMCC\Bin\..\include\stddef.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: D:\Keil MDK5\ARM\ARMCC\Bin\..\include\math.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_rcc_ex.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_gpio.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_gpio_ex.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_dma.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_dma_ex.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_mdma.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_dcmi.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_exti.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_cortex.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_hsem.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_i2c.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_i2c_ex.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_pwr.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_pwr_ex.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_spi.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_spi_ex.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim_ex.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ../Core/Inc/tim.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ..\Drivers\BSP\Camera\ov7725.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ..\Drivers\BSP\ST7735\lcd.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ..\Drivers\BSP\ST7735\st7735.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: ..\Drivers\BSP\ST7735\st7735_reg.h
-12-mytest-base by dcmi2lcd-before freertos\camera.o: D:\Keil MDK5\ARM\ARMCC\Bin\..\include\stdio.h
+12-mytest-base\ by\ dcmi2lcd-before\ freertos/camera.o: \
+  ..\Drivers\BSP\Camera\camera.c ..\Drivers\BSP\Camera\camera.h \
+  ..\Core\Inc\main.h ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h \
+  ..\Core\Inc\stm32h7xx_hal_conf.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h \
+  ..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h \
+  ..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h743xx.h \
+  ..\Drivers\CMSIS\Include\core_cm7.h \
+  ..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dcmi.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_spi.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_spi_ex.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_tim.h \
+  ..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_tim_ex.h \
+  ..\Core\Inc\tim.h ..\Drivers\BSP\Camera\ov7725.h \
+  ..\Drivers\BSP\ST7735\lcd.h ..\Drivers\BSP\ST7735\st7735.h \
+  ..\Drivers\BSP\ST7735\st7735_reg.h

@@ -1,3 +1,28 @@
+
+
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.d
+*.axf
+*.iex
+*.dep
+*.dbg
+*.crf
+*.htm
+*.lnp
+*.sct
+*.idx
+*.o
+*.ept
+
+# IDE specific files
+*.uvgui.*
+*.uvguix.*
+
 # dot files
 /.vscode/launch.json
 /.settings
@@ -13,3 +38,44 @@
 # eide template
 *.ept
 *.eide-template
+.eide/eide.json
+
+# MDK-ARM specific ignores
+MDK-ARM/12-MYTEST-Base by DCMI2LCD-Before FreeRtos.uvguix.YEYY4
+MDK-ARM/12-MYTEST-Base by DCMI2LCD-Before FreeRtos.uvprojx
+MDK-ARM/**/RTE/
+MDK-ARM/**/*.uvoptx
+MDK-ARM/**/*.uvprojx.bak
+MDK-ARM/**/DebugConfig/
+MDK-ARM/**/Listings/
+MDK-ARM/**/Objects/
+
+# CMSIS package cache and temporary files
+.cmsis/
+*.pack
+
+# Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+*~
+
+# Editor backup files
+*.orig
+*.rej
+
+# Compiler and linker specific
+*.su
+*.i
+*.s
+*.ii
+*.bc

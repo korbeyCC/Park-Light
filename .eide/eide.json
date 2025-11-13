@@ -68,9 +68,60 @@
         ]
       },
       {
+        "name": "Middlewares",
+        "files": [],
+        "folders": [
+          {
+            "name": "FreeRTOS",
+            "files": [
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/croutine.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/event_groups.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/list.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/queue.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/tasks.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/timers.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c"
+              },
+              {
+                "path": "Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c"
+              }
+            ],
+            "folders": []
+          }
+        ]
+      },
+      {
         "name": "Drivers",
         "files": [],
         "folders": [
+          {
+            "name": "CMSIS",
+            "files": [
+              {
+                "path": "Core/Src/system_stm32h7xx.c"
+              }
+            ],
+            "folders": []
+          },
           {
             "name": "STM32H7xx_HAL_Driver",
             "files": [
@@ -141,158 +192,47 @@
             "folders": []
           },
           {
-            "name": "CMSIS",
-            "files": [
-              {
-                "path": "Core/Src/system_stm32h7xx.c"
-              }
-            ],
-            "folders": []
-          }
-        ]
-      },
-      {
-        "name": "Middlewares",
-        "files": [],
-        "folders": [
-          {
-            "name": "FreeRTOS",
-            "files": [
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/croutine.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/event_groups.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/list.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/queue.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/tasks.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/timers.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c"
-              },
-              {
-                "path": "Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c"
-              }
-            ],
-            "folders": []
-          }
-        ]
-      },
-      {
-        "name": "D:",
-        "files": [],
-        "folders": [
-          {
-            "name": "YEYY4",
+            "name": "BSP",
             "files": [],
             "folders": [
               {
-                "name": "Desktop",
-                "files": [],
-                "folders": [
+                "name": "Camera",
+                "files": [
                   {
-                    "name": "毕业设计",
-                    "files": [],
-                    "folders": [
-                      {
-                        "name": "MiniSTM32H7xx-master",
-                        "files": [],
-                        "folders": [
-                          {
-                            "name": "SDK",
-                            "files": [],
-                            "folders": [
-                              {
-                                "name": "HAL",
-                                "files": [],
-                                "folders": [
-                                  {
-                                    "name": "STM32H743",
-                                    "files": [],
-                                    "folders": [
-                                      {
-                                        "name": "12.2-MYTEST-Base by DCMI2LCD-after FreeRtos",
-                                        "files": [],
-                                        "folders": [
-                                          {
-                                            "name": "Drivers",
-                                            "files": [],
-                                            "folders": [
-                                              {
-                                                "name": "BSP",
-                                                "files": [],
-                                                "folders": [
-                                                  {
-                                                    "name": "Camera",
-                                                    "files": [
-                                                      {
-                                                        "path": "Drivers/BSP/Camera/camera.c"
-                                                      },
-                                                      {
-                                                        "path": "Drivers/BSP/Camera/ov7725.c"
-                                                      },
-                                                      {
-                                                        "path": "Drivers/BSP/Camera/ov7725_regs.c"
-                                                      }
-                                                    ],
-                                                    "folders": []
-                                                  },
-                                                  {
-                                                    "name": "ST7735",
-                                                    "files": [
-                                                      {
-                                                        "path": "Drivers/BSP/ST7735/lcd.c"
-                                                      },
-                                                      {
-                                                        "path": "Drivers/BSP/ST7735/logo.c"
-                                                      },
-                                                      {
-                                                        "path": "Drivers/BSP/ST7735/logo_128_160.c"
-                                                      },
-                                                      {
-                                                        "path": "Drivers/BSP/ST7735/logo_160_80.c"
-                                                      },
-                                                      {
-                                                        "path": "Drivers/BSP/ST7735/st7735.c"
-                                                      },
-                                                      {
-                                                        "path": "Drivers/BSP/ST7735/st7735_reg.c"
-                                                      }
-                                                    ],
-                                                    "folders": []
-                                                  }
-                                                ]
-                                              }
-                                            ]
-                                          }
-                                        ]
-                                      }
-                                    ]
-                                  }
-                                ]
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    ]
+                    "path": "Drivers/BSP/Camera/camera.c"
+                  },
+                  {
+                    "path": "Drivers/BSP/Camera/ov7725.c"
+                  },
+                  {
+                    "path": "Drivers/BSP/Camera/ov7725_regs.c"
                   }
-                ]
+                ],
+                "folders": []
+              },
+              {
+                "name": "ST7735",
+                "files": [
+                  {
+                    "path": "Drivers/BSP/ST7735/lcd.c"
+                  },
+                  {
+                    "path": "Drivers/BSP/ST7735/logo.c"
+                  },
+                  {
+                    "path": "Drivers/BSP/ST7735/logo_128_160.c"
+                  },
+                  {
+                    "path": "Drivers/BSP/ST7735/logo_160_80.c"
+                  },
+                  {
+                    "path": "Drivers/BSP/ST7735/st7735.c"
+                  },
+                  {
+                    "path": "Drivers/BSP/ST7735/st7735_reg.c"
+                  }
+                ],
+                "folders": []
               }
             ]
           }
@@ -314,45 +254,15 @@
   "targets": {
     "12-MYTEST-Base by DCMI2LCD-Before FreeRtos": {
       "excludeList": [],
-      "toolchain": "AC5",
+      "toolchain": "AC6",
       "compileConfig": {
         "cpuType": "Cortex-M7",
         "archExtensions": "",
         "floatingPointHardware": "double",
-        "scatterFilePath": "",
         "useCustomScatterFile": false,
+        "scatterFilePath": "<YOUR_SCATTER_FILE>.sct",
         "storageLayout": {
           "RAM": [
-            {
-              "tag": "RAM",
-              "id": 1,
-              "mem": {
-                "startAddr": "0x0",
-                "size": "0x0"
-              },
-              "isChecked": false,
-              "noInit": false
-            },
-            {
-              "tag": "RAM",
-              "id": 2,
-              "mem": {
-                "startAddr": "0x0",
-                "size": "0x0"
-              },
-              "isChecked": false,
-              "noInit": false
-            },
-            {
-              "tag": "RAM",
-              "id": 3,
-              "mem": {
-                "startAddr": "0x0",
-                "size": "0x0"
-              },
-              "isChecked": false,
-              "noInit": false
-            },
             {
               "tag": "IRAM",
               "id": 1,
@@ -376,36 +286,6 @@
           ],
           "ROM": [
             {
-              "tag": "ROM",
-              "id": 1,
-              "mem": {
-                "startAddr": "0x0",
-                "size": "0x0"
-              },
-              "isChecked": false,
-              "isStartup": false
-            },
-            {
-              "tag": "ROM",
-              "id": 2,
-              "mem": {
-                "startAddr": "0x0",
-                "size": "0x0"
-              },
-              "isChecked": false,
-              "isStartup": false
-            },
-            {
-              "tag": "ROM",
-              "id": 3,
-              "mem": {
-                "startAddr": "0x0",
-                "size": "0x0"
-              },
-              "isChecked": false,
-              "isStartup": false
-            },
-            {
               "tag": "IROM",
               "id": 1,
               "mem": {
@@ -414,34 +294,42 @@
               },
               "isChecked": true,
               "isStartup": true
-            },
-            {
-              "tag": "IROM",
-              "id": 2,
-              "mem": {
-                "startAddr": "0x0",
-                "size": "0x0"
-              },
-              "isChecked": false,
-              "isStartup": false
             }
           ]
         },
         "options": "null"
       },
-      "uploader": "JLink",
+      "uploader": "OpenOCD",
       "uploadConfig": {
         "bin": "",
-        "baseAddr": "",
-        "cpuInfo": {
-          "vendor": "null",
-          "cpuName": "null"
-        },
-        "proType": 1,
-        "speed": 8000,
-        "otherCmds": ""
+        "target": "stm32h7x",
+        "interface": "stlink",
+        "baseAddr": "0x08000000"
       },
-      "uploadConfigMap": {},
+      "uploadConfigMap": {
+        "JLink": {
+          "bin": "",
+          "baseAddr": "",
+          "cpuInfo": {
+            "vendor": "null",
+            "cpuName": "null"
+          },
+          "proType": 1,
+          "speed": 8000,
+          "otherCmds": ""
+        },
+        "STLink": {
+          "bin": "",
+          "proType": "SWD",
+          "resetMode": "default",
+          "runAfterProgram": true,
+          "speed": 4000,
+          "address": "0x08000000",
+          "elFile": "None",
+          "optionBytes": ".eide/12-mytest-base by dcmi2lcd-before freertos.st.option.bytes.ini",
+          "otherCmds": ""
+        }
+      },
       "custom_dep": {
         "name": "default",
         "incList": [
@@ -472,8 +360,9 @@
           "beforeBuildTasks": [],
           "afterBuildTasks": [],
           "global": {
-            "use-microLIB": false,
-            "output-debug-info": "enable"
+            "use-microLIB": true,
+            "output-debug-info": "enable",
+            "big-endian": true
           },
           "c/cpp-compiler": {
             "optimization": "level-3",
@@ -489,10 +378,32 @@
             "$outputTaskExcludes": [
               ".bin"
             ],
+            "output-format": "elf"
+          }
+        },
+        "AC6": {
+          "version": 3,
+          "beforeBuildTasks": [],
+          "afterBuildTasks": [],
+          "global": {
+            "use-microLIB": true,
+            "output-debug-info": "enable"
+          },
+          "c/cpp-compiler": {
+            "optimization": "level-0",
+            "language-c": "c99",
+            "language-cpp": "c++11",
+            "warnings": "ac5-like-warnings"
+          },
+          "asm-compiler": {
+            "$use": "asm-auto"
+          },
+          "linker": {
+            "$outputTaskExcludes": [
+              ".bin"
+            ],
             "output-format": "elf",
-            "xo-base": "",
-            "ro-base": "",
-            "rw-base": ""
+            "misc-controls": "--diag_suppress=L6329"
           }
         }
       }
