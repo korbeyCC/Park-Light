@@ -358,8 +358,8 @@
 
 #define USAT                    0xA7 /* U Component Saturation Gain     */
 #define VSAT                    0xA8 /* V Component Saturation Gain     */
-#define HUECOS                  0xA9 /* Cosine value ¡Á 0x80             */
-#define HUESIN                  0xAA /* Sine value ¡Á 0x80               */
+#define HUECOS                  0xA9 /* Cosine value Ã— 0x80             */
+#define HUESIN                  0xAA /* Sine value Ã— 0x80               */
 #define SIGN_BIT                0xAB /* Sign Bit for Hue and Brightness */
 
 #define DSPAUTO                 0xAC /* DSP Auto Function ON/OFF Control */
